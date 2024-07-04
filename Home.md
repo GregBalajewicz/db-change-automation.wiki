@@ -10,4 +10,5 @@ The article describes the simpler version of this code but to see this in action
 
 `.\ApplyAllChangeScripts1.ps1 -Connectionstr "Initial Catalog=programming_book_store;Data source=localhost;Encrypt=True;Integrated Security=true;TrustServerCertificate=True"`
 
+For other details, please see https://www.linkedin.com/pulse/devops-part-51-handle-db-changes-intro-greg-bala-abyxc/  
 
