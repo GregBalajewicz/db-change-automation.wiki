@@ -4,3 +4,7 @@ The article describes the simpler version of this code but to see this in action
 
 1. Create sample database (the scritps are for SQL Server) via this script: `Create and seed scripts/DDL - create.sql`
 2. Add to the database the "schemahistory" objects using this script: `Create and seed scripts/schemahistory/DDL - create.sql`
+3. Run this PowerShell script to apply all changes in the "Changes" folder to the DB `Changes/ApplyAllChangeScripts1.ps1`. 
+Be aware of some comments at the top of this file to help you run it
+> dfdf
+
